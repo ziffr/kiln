@@ -19,7 +19,7 @@
     "@kiln/validation": "*",
     "@xyflow/react": "^12.11.0",
     "elkjs": "^0.11.0",
-    "i18next": "^26.0.0",
+    "i18next": "^26.4.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-i18next": "^17.0.0"
